@@ -8,31 +8,28 @@ const ContactUs = () => {
   const [error, setError] = useState('')
 
   const sendWhatsAppMessage = () => {
-    // Clear previous error
     setError('')
 
-    // Validation: all fields must be filled
     if (!firstName.trim() || !lastName.trim() || !email.trim() || !message.trim()) {
       setError('Please fill in all fields before sending.')
       return
     }
 
-    // Optional: basic email format validation
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
     if (!emailPattern.test(email.trim())) {
       setError('Please enter a valid email address.')
       return
     }
 
-    // Format phone number
-    const rawNumber = "01614326888"
+    // WhatsApp number: 01335350715
+    const rawNumber = "01335350715"
     let formattedNumber = rawNumber.replace(/\D/g, '')
     if (formattedNumber.startsWith('0')) {
       formattedNumber = '880' + formattedNumber.substring(1)
     }
 
     const fullName = `${firstName} ${lastName}`.trim()
-    const messageBody = `Hello Serenity Spa,%0A%0AName: ${fullName}%0AEmail: ${email}%0AMessage: ${message}`
+    const messageBody = `🕉️ New Contact Message 🕉️\n\nName: ${fullName}\nEmail: ${email}\n\nMessage:\n${message}`
     const whatsappUrl = `https://wa.me/${formattedNumber}?text=${encodeURIComponent(messageBody)}`
     
     window.open(whatsappUrl, '_blank')
@@ -41,10 +38,9 @@ const ContactUs = () => {
   return (
     <div className="min-h-screen bg-stone-50 flex items-center justify-center py-12 px-6">
       <div className="max-w-5xl w-full grid md:grid-cols-2 bg-white shadow-2xl overflow-hidden rounded-sm">
-        
         {/* Info Side */}
         <div className="bg-[#4a6741] p-12 text-white flex flex-col justify-center">
-          <h1 className="display text-4xl font-bold mb-8">Get in Touch</h1>
+          <h1 className="text-4xl font-bold mb-8">Get in Touch</h1>
           <div className="space-y-8">
             <div>
               <h4 className="text-[10px] uppercase tracking-[0.3em] text-white/60 mb-2">Location</h4>

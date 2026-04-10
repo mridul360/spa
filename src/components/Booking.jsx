@@ -56,7 +56,7 @@ const BookingPage = () => {
       setError('Please enter a valid phone number (at least 10 digits).')
       return
     }
-    const whatsappNumber = "8801614326888"
+    const whatsappNumber = "8801335350715"
     const bookingMessage = `
 🕉️ NEW BOOKING REQUEST 🕉️
 
