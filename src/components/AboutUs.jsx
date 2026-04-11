@@ -1,4 +1,5 @@
 import React from 'react'
+import Footer from './Footer'
 
 const AboutUs = () => {
   return (
@@ -45,6 +46,7 @@ const AboutUs = () => {
           ))}
         </div>
       </section>
+      <Footer />
     </div>
   )
 }

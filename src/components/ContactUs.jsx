@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import Footer from './Footer'
 
 const ContactUs = () => {
   const [firstName, setFirstName] = useState('')
@@ -36,8 +37,9 @@ const ContactUs = () => {
   }
 
   return (
-    <div className="min-h-screen bg-stone-50 flex items-center justify-center py-12 px-6">
-      <div className="max-w-5xl w-full grid md:grid-cols-2 bg-white shadow-2xl overflow-hidden rounded-sm">
+    <div className="min-h-screen bg-stone-50 flex flex-col">
+      <div className="flex-1 flex items-center justify-center py-12 px-6">
+        <div className="max-w-5xl w-full grid md:grid-cols-2 bg-white shadow-2xl overflow-hidden rounded-sm">
         {/* Info Side */}
         <div className="bg-[#4a6741] p-12 text-white flex flex-col justify-center">
           <h1 className="text-4xl font-bold mb-8">Get in Touch</h1>
@@ -117,6 +119,8 @@ const ContactUs = () => {
         </div>
 
       </div>
+      </div>
+      <Footer />
     </div>
   )
 }

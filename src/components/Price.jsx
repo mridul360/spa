@@ -1,4 +1,5 @@
 import React from 'react'
+import Footer from './Footer'
 
 const Price = () => {
   const services = [
@@ -69,8 +70,8 @@ const Price = () => {
   ]
 
   return (
-    <div className="bg-white text-stone-800 py-20 px-6">
-      <div className="max-w-6xl mx-auto">
+    <div className="bg-white text-stone-800">
+      <div className="max-w-6xl mx-auto py-20 px-6">
         <div className="text-center mb-16">
           <h1 className="text-5xl font-bold text-[#4a6741] mb-4">Service Menu</h1>
           <div className="w-24 h-px bg-[#b5a96e] mx-auto"></div>
@@ -96,6 +97,7 @@ const Price = () => {
           ))}
         </div>
       </div>
+      <Footer />
     </div>
   )
 }

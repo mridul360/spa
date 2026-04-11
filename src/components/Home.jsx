@@ -1,4 +1,5 @@
 import React from 'react'
+import Footer from './Footer'
 const Home = () => {
   return (
     <div style={{ fontFamily: "'Jost', sans-serif" }} className="bg-white text-stone-800 overflow-x-hidden">
@@ -159,6 +160,7 @@ const Home = () => {
           ))}
         </div>
       </section>
+      <Footer />
     </div>
   )
 }

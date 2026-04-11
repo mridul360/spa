@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import Footer from './Footer'
 
 const BookingPage = () => {
   const [name, setName] = useState('')
@@ -79,8 +80,9 @@ Please confirm availability.
   const today = new Date().toISOString().split('T')[0]
 
   return (
-    <div className="min-h-screen bg-stone-50 flex items-center justify-center py-12 px-6">
-      <div className="max-w-6xl w-full grid md:grid-cols-2 bg-white shadow-2xl overflow-hidden rounded-sm">
+    <div className="min-h-screen bg-stone-50 flex flex-col">
+      <div className="flex-1 flex items-center justify-center py-12 px-6">
+        <div className="max-w-6xl w-full grid md:grid-cols-2 bg-white shadow-2xl overflow-hidden rounded-sm">
         {/* Left side – Info (unchanged) */}
         <div className="bg-[#4a6741] p-8 md:p-12 text-white flex flex-col justify-between">
           <div>
@@ -206,6 +208,8 @@ Please confirm availability.
           </form>
         </div>
       </div>
+      </div>
+      <Footer />
     </div>
   )
 }
