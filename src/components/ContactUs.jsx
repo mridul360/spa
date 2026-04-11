@@ -45,12 +45,12 @@ const ContactUs = () => {
           <h1 className="text-4xl font-bold mb-8">Get in Touch</h1>
           <div className="space-y-8">
             <div>
-              <h4 className="text-[10px] uppercase tracking-[0.3em] text-white/60 mb-2">Location</h4>
-              <p className="font-light">123 Tranquility Lane, Zen Valley<br />California, 90210</p>
+              <h4 className="text-[10px] uppercase tracking-[0.3em] text-white/60 mb-2">Location 📍</h4>
+              <p className="font-light">Gulshan Road-2, Dhaka, Bangladesh</p>
             </div>
             <div>
               <h4 className="text-[10px] uppercase tracking-[0.3em] text-white/60 mb-2">Reservations</h4>
-              <p className="font-light">+1 (555) 0123 4567<br />hello@serenityspa.com</p>
+              <p className="font-light">01335350715<br />gulshansernityspa@gmail.com</p>
             </div>
             <div>
               <h4 className="text-[10px] uppercase tracking-[0.3em] text-white/60 mb-2">Hours</h4>

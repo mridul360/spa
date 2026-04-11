@@ -110,7 +110,7 @@ Please confirm availability.
             </div>
           </div>
           <div className="mt-8 pt-6 border-t border-white/20 text-xs text-white/50">
-            <p>📍 Dhaka, Bangladesh</p>
+            <p>📍 Gulshan Road-2, Dhaka, Bangladesh</p>
           </div>
         </div>
 

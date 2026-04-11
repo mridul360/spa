@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { RiMenuLine, RiCloseLine } from 'react-icons/ri';
+import logo from '../assets/logo.png';
 
 const navLinks = [
   { label: 'Home',     to: '/'        },
@@ -10,7 +11,6 @@ const navLinks = [
   { label: 'Booking',  to: '/booking' },
 ];
 
-// Helper to get class names for desktop links (v5 style)
 const getDesktopLinkClass = (isActive) =>
   isActive
     ? 'text-[12px] tracking-widest uppercase font-medium px-5 py-2 rounded-full bg-[#5a7c5a] text-white border border-[#5a7c5a] transition-all duration-300'
@@ -28,23 +28,14 @@ const Navbar = () => {
     <nav className="bg-white border-b border-stone-200 shadow-sm">
       <div className="h-px w-full bg-gradient-to-r from-transparent via-[#7a9e7a] to-transparent opacity-60" />
 
-      <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-20">
-        {/* Logo (unchanged) */}
-        <NavLink to="/" className="flex items-center gap-3 group">
-          <svg viewBox="0 0 36 36" fill="none" className="w-9 h-9">
-            <circle cx="18" cy="18" r="17.5" stroke="#7a9e7a" strokeWidth="0.8" />
-            <path d="M18 8 C14 12,10 15,10 20 C10 25,14 28,18 29 C22 28,26 25,26 20 C26 15,22 12,18 8Z" fill="#7a9e7a" fillOpacity="0.18" />
-            <path d="M18 11 C16 14.5,13 17,13 21 C13 24,15.5 26.5,18 27.5 C20.5 26.5,23 24,23 21 C23 17,20 14.5,18 11Z" fill="#5a7c5a" fillOpacity="0.55" />
-            <line x1="18" y1="11" x2="18" y2="27.5" stroke="#5a7c5a" strokeWidth="0.7" strokeDasharray="1.5 1.5" />
-          </svg>
-          <div className="flex flex-col leading-tight">
-            <span className="text-xl font-light tracking-widest text-stone-800 group-hover:text-[#5a7c5a] transition-colors">
-              SERENITY
-            </span>
-            <span className="text-[9px] tracking-[0.4em] text-[#7a9e7a] uppercase">
-              Wellness &amp; Spa
-            </span>
-          </div>
+      <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-24 md:h-24">
+        {/* Logo */}
+        <NavLink to="/" className="flex items-center group">
+          <img
+            src={logo}
+            alt="Serenity Wellness & Spa"
+            className="h-20 w-auto sm:h-20 md:h-22 lg:h-24 max-w-[180px] sm:max-w-[220px] md:max-w-[240px] object-contain transition-all duration-300"
+          />
         </NavLink>
 
         {/* Desktop Navigation */}

@@ -7,10 +7,10 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto">
 
         {/* Main Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12">
 
           {/* Brand Section */}
-          <div className="col-span-2 sm:col-span-2 md:col-span-1 space-y-5">
+          <div className="sm:col-span-2 md:col-span-1 space-y-5">
             <div className="flex items-center gap-3">
               <div className="flex flex-col leading-tight">
                 <span className="text-xl font-light tracking-widest text-white uppercase">
@@ -27,7 +27,7 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div className="col-span-1">
+          <div>
             <h4 className="text-white text-[10px] uppercase tracking-[0.3em] mb-5 font-medium">
               Navigation
             </h4>
@@ -41,7 +41,7 @@ const Footer = () => {
           </div>
 
           {/* Services */}
-          <div className="col-span-1">
+          <div>
             <h4 className="text-white text-[10px] uppercase tracking-[0.3em] mb-5 font-medium">
               Services
             </h4>
@@ -61,7 +61,7 @@ const Footer = () => {
           </div>
 
           {/* Contact Info */}
-          <div className="col-span-2 sm:col-span-2 md:col-span-1">
+          <div className="sm:col-span-2 md:col-span-1">
             <h4 className="text-white text-[10px] uppercase tracking-[0.3em] mb-5 font-medium">
               Get in Touch
             </h4>
